@@ -3,12 +3,12 @@
     <channel>
         <title>Watchroom</title>
         <item>
-            <title>0.3.3</title>
-            <pubDate>Fri, 25 Dec 2026 09:50:27 -0600</pubDate>
-            <sparkle:version>210</sparkle:version>
-            <sparkle:shortVersionString>0.3.3</sparkle:shortVersionString>
+            <title>0.3.4</title>
+            <pubDate>Fri, 25 Dec 2026 09:59:03 -0600</pubDate>
+            <sparkle:version>211</sparkle:version>
+            <sparkle:shortVersionString>0.3.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/oakif/watchroom-releases/releases/download/v0.3.3/Watchroom-0.3.3.dmg" length="38526341" type="application/octet-stream" sparkle:edSignature="JE+ee0xLmvOxmFHYXOlHGfnvOtO/XR8dcHS5E8ZCQ/ryA7xo12uVO2IPet8fIC83DfhaVWlG6pmeOAc62aXDBQ=="/>
+            <enclosure url="https://github.com/oakif/watchroom-releases/releases/download/v0.3.4/Watchroom-0.3.4.dmg" length="38525962" type="application/octet-stream" sparkle:edSignature="biE8xEGvAifDc4Q0dwx/RzT0jjXX26MclYX+J6t+IPz6A2b4mHsqlqS2SZhxXW+Y9xT6aIGynbRey2AUxJJ2CA=="/>
         </item>
     </channel>
 </rss>
